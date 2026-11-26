@@ -6,7 +6,7 @@ Podklady k seminární práci z Manažerského modelování (ZČU, cvičení ÚT
 
 | soubor | co to je |
 |---|---|
-| `MAM_2026_Prijmeni.xlsx` | připravené rozvržení modelu v Excelu – proměnné, účelová funkce, 4 omezení a vzorce `SUMPRODUCT`. Řešitel je potřeba spustit ručně. |
+| `MAM_2026_Prijmeni.xlsx` | hotový model – vyřešený Řešitelem (Simplex LP), včetně listu **Výsledková sestava 1**. Nastavení Řešitele je ve wookbooku uložené, takže po otevření stačí Data → Řešitel → Řešit. |
 | `MAM_2026_chat.pdf` | přepis přípravy – odvození modelu, výsledek a postup v Řešiteli krok za krokem |
 
 ## Model
@@ -42,6 +42,8 @@ Obligatorní podmínky: `x1, x2, x3 >= 0`
 | x2 (přívěšky) | 56 |
 | x3 (balení filamentu) | 5,28 |
 | **zisk z** | **13 936 Kč** |
+
+List `Model` obsahuje vyřešené hodnoty, list `Výsledková sestava 1` je výstup Řešitele.
 
 Vázaná omezení jsou čas (144 h) a skladovací prostor (100 ks), materiál vychází přesně.
 Energie zůstává nevyužitá – spotřeba 10,72 kWh z 15 kWh.
